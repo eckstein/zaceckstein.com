@@ -11,8 +11,12 @@
   <meta property="og:description" content="{{ description or site.description }}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:image" content="{{ site.url }}/assets/img/headshot.jpg">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="{{ site.url }}/assets/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zac Eckstein. A tendency to get involved.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ site.url }}/assets/img/share.jpg">
   {% if noindex %}<meta name="robots" content="noindex">{% endif %}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="The Lookout" href="{{ site.feed }}">
