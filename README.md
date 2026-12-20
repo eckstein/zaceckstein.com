@@ -1,9 +1,21 @@
 # zaceckstein.com
 
-Zac Eckstein's personal site. Plain HTML and CSS, no build step, hosted on Netlify.
+Zac Eckstein's personal site. A static site built with [Eleventy](https://www.11ty.dev/) and hosted on Netlify.
 
-- `index.html`: the whole site
-- `styles.css`: styles
-- `thanks/`: contact form confirmation page
+## Working on it
 
-Preview locally with `python3 -m http.server` and open http://localhost:8000.
+```
+npm install
+npm run dev     # local preview at http://localhost:8080
+npm run build   # writes the site to _site/
+```
+
+## Where things live
+
+- `src/index.njk`, `about.njk`, `now.njk`, `contact.njk`: the main pages
+- `src/projects/*.md`: one Markdown file per project. Front matter sets the title, verb (build, write, organize, wonder), category, status and link.
+- `src/_data/writing.js`: pulls recent posts from the Substack feed each time the site builds, and falls back to `src/_lib/writing-cache.json` if the feed is unreachable
+- `src/_data/site.json`: navigation and site-wide text
+- `src/assets/`: styles and images
+
+The Writing page only refreshes when the site rebuilds.

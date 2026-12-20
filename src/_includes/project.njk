@@ -1,0 +1,26 @@
+---
+layout: base.njk
+---
+<article class="page project-page">
+  <p class="meta crumbs"><a href="/projects/">Projects</a> / {{ verb | capitalize }}</p>
+  <header class="page-head">
+    <h1>{{ title }}</h1>
+    <p class="standfirst">{{ summary }}</p>
+    <dl class="facts">
+      <div><dt>Kind</dt><dd>{{ category }}</dd></div>
+      <div><dt>Status</dt><dd><span class="status status-{{ status | lower | replace(' ', '-') }}">{{ status }}</span></dd></div>
+      {% if since %}<div><dt>Since</dt><dd>{{ since }}</dd></div>{% endif %}
+      {% if link %}<div><dt>Find it</dt><dd><a href="{{ link }}">{{ linkLabel or link }} ↗</a></dd></div>{% endif %}
+    </dl>
+  </header>
+  {% if image %}
+  <figure class="wide-figure">
+    <img src="/assets/img/{{ image }}" alt="{{ imageAlt }}" loading="lazy">
+    {% if imageCaption %}<figcaption>{{ imageCaption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+  <p class="back"><a href="/projects/">← All projects</a></p>
+</article>

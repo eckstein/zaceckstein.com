@@ -1,0 +1,33 @@
+---
+layout: base.njk
+title: Contact
+permalink: /contact/
+description: Get in touch with Zac Eckstein about collaboration, work, interviews, speaking, or an interesting conversation.
+---
+<div class="page">
+  <header class="page-head">
+    <p class="meta">Contact</p>
+    <h1>Say hello.</h1>
+    <p class="standfirst">I'm glad to hear about collaborations, professional opportunities, interviews, speaking invitations, story tips, and interesting questions. I read everything and reply to most of it.</p>
+  </header>
+
+  <form class="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="company" action="/thanks/">
+    <input type="hidden" name="form-name" value="contact">
+    <p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
+    <label><span>Name</span><input type="text" name="name" autocomplete="name" required></label>
+    <label><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+    <label><span>What's this about?</span>
+      <select name="topic">
+        <option>Just saying hello</option>
+        <option>A project or collaboration</option>
+        <option>Work</option>
+        <option>Press or speaking</option>
+        <option>A story tip</option>
+      </select>
+    </label>
+    <label><span>Message</span><textarea name="message" rows="6" required></textarea></label>
+    <button class="button" type="submit">Send</button>
+  </form>
+
+  <p class="back">Prefer to follow along quietly? <a href="{{ site.substack }}/subscribe">Subscribe to The Lookout ↗</a></p>
+</div>

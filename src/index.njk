@@ -1,0 +1,94 @@
+---
+layout: base.njk
+---
+<section class="hero">
+  <div class="hero-copy">
+    <p class="meta">Ethel, Washington</p>
+    <h1><span class="hello">Hi, I'm Zac.</span> I have a tendency to <em>get involved</em>.</h1>
+    <p class="lede">I'm a developer, marketer, writer, and community organizer living on five acres in rural Washington.</p>
+    <p>I spend my days working in education technology and much of my spare time building software, exploring public policy, and trying to improve the little corner of the world I call home.</p>
+    <p class="aside">I also occasionally finish things.</p>
+    <p class="actions">
+      <a class="button" href="/projects/">Explore my projects</a>
+      <a class="arrow-link" href="/about/">More about me →</a>
+    </p>
+  </div>
+  <figure class="hero-photo">
+    <svg class="topo" viewBox="0 0 400 400" aria-hidden="true">
+      <g fill="none" stroke="currentColor" stroke-width="1.2">
+        <path d="M200 28c62 0 118 30 148 82s34 118 4 172-88 90-152 90-124-34-154-90-22-122 10-172 82-82 144-82z"/>
+        <path d="M200 62c50 0 96 24 120 66s28 96 4 140-72 72-124 72-102-28-126-72-18-100 8-140 68-66 118-66z"/>
+        <path d="M202 98c38 0 74 18 92 50s22 74 2 108-56 54-96 54-78-22-96-56-14-76 6-108 54-48 92-48z"/>
+        <path d="M204 136c26 0 50 12 62 34s14 50 2 72-38 36-66 36-52-14-64-38-10-50 4-72 36-32 62-32z"/>
+        <path d="M206 172c14 0 26 6 32 18s8 26 0 38-20 18-34 18-28-8-34-20-4-26 4-38 18-16 32-16z"/>
+      </g>
+    </svg>
+    <img src="/assets/img/zac-portrait.webp" width="825" height="1200" alt="Zac Eckstein, smiling with his arms crossed">
+    <figcaption class="scribble">that's me <svg viewBox="0 0 60 30" aria-hidden="true"><path d="M4 6c14 14 30 18 50 16M44 12l11 10-14 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></figcaption>
+  </figure>
+</section>
+
+<section class="band verbs" aria-label="What I do">
+  <ul>
+    {% for v in site.verbs %}
+    <li><a href="/projects/#{{ v.key }}"><span class="verb">I {{ v.label | lower }}.</span><span class="verb-blurb">{{ v.blurb }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <header class="section-head">
+    <p class="meta">Projects</p>
+    <h2>Things I've been working on</h2>
+  </header>
+  <ol class="index">
+    {% for p in collections.projects | featured %}
+    <li>
+      <a href="{{ p.url }}">
+        <span class="index-num meta">0{{ loop.index }}</span>
+        <span class="index-main">
+          <span class="index-title">{{ p.data.title }}</span>
+          <span class="index-desc">{{ p.data.home or p.data.summary }}</span>
+        </span>
+        <span class="index-meta meta">{{ p.data.category }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+  <p><a class="arrow-link" href="/projects/">View all projects →</a></p>
+</section>
+
+<section class="section tinted">
+  <header class="section-head">
+    <p class="meta">Writing</p>
+    <h2>Lately, I've been thinking about…</h2>
+    <p class="section-sub">Recent articles, observations, and half-finished answers to interesting questions.</p>
+  </header>
+  <ul class="posts">
+    {% for post in writing.essays | limit(4) %}
+    <li>
+      <time class="meta" datetime="{{ post.date | isoDate }}">{{ post.date | niceDate }}</time>
+      <a href="{{ post.url }}"><span class="post-title">{{ post.title }}</span><span class="post-sub">{{ post.subtitle }}</span></a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p><a class="arrow-link" href="/writing/">All writing →</a></p>
+</section>
+
+<section class="section split">
+  <figure class="split-photo">
+    <img src="/assets/img/workshop.webp" width="1600" height="900" alt="Zac cutting lumber on a miter saw in his workshop" loading="lazy">
+  </figure>
+  <div class="split-copy">
+    <p class="meta">Home</p>
+    <h2>Somewhere between Seattle and Portland.</h2>
+    <p>I live in Ethel, Washington, a small rural community in the foothills of the Cascades, with my dad and two large dogs.</p>
+    <p>When I'm away from a keyboard, there's a reasonable chance I'm in the workshop, working on the property, or starting another project I probably didn't need.</p>
+    <p><a class="arrow-link" href="/about/">More about my life →</a></p>
+  </div>
+</section>
+
+<section class="section invite">
+  <h2>Have an idea, a question, or a problem worth pulling apart?</h2>
+  <p><a class="button" href="/contact/">Get in touch</a> <a class="arrow-link" href="/now/">See what I'm up to now →</a></p>
+</section>

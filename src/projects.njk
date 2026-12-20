@@ -1,0 +1,40 @@
+---
+layout: base.njk
+title: Projects
+permalink: /projects/
+description: Software, writing, organizing, and other things Zac Eckstein has made, started, or gotten tangled up in.
+---
+<div class="page">
+  <header class="page-head">
+    <p class="meta">Projects</p>
+    <h1>I build. I write. I organize. I wonder.</h1>
+    <p class="standfirst">A running collection of things I've made, started, or gotten tangled up in. Some are finished. Some are retired. Most are somewhere in between.</p>
+  </header>
+
+  {% for v in site.verbs %}
+  {% set items = collections.projects | byVerb(v.key) %}
+  <section class="verb-group" id="{{ v.key }}">
+    <header>
+      <h2>{{ v.label }}</h2>
+      <p>{{ v.blurb }}</p>
+    </header>
+    {% if items.length %}
+    <ol class="index">
+      {% for p in items %}
+      <li>
+        <a href="{{ p.url }}">
+          <span class="index-main">
+            <span class="index-title">{{ p.data.title }}</span>
+            <span class="index-desc">{{ p.data.summary }}</span>
+          </span>
+          <span class="index-meta meta">{{ p.data.category }}<br><span class="status status-{{ p.data.status | lower | replace(' ', '-') }}">{{ p.data.status }}</span></span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}
+    <p class="empty">Most of what belongs here hasn't been written down yet. In the meantime, the <a href="/now/">Now page</a> has what I'm currently chewing on.</p>
+    {% endif %}
+  </section>
+  {% endfor %}
+</div>

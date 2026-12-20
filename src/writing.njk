@@ -1,0 +1,46 @@
+---
+layout: base.njk
+title: Writing
+permalink: /writing/
+description: Essays and commentary on politics, policy, and rural life, plus The Sunday Lookout, a weekly show about the news that matters in Lewis County.
+---
+<div class="page">
+  <header class="page-head">
+    <p class="meta">Writing</p>
+    <h1>Essays, commentary, and a weekly show.</h1>
+    <p class="standfirst">Most of what I write is published in <a href="{{ site.substack }}">The Lookout</a>, my newsletter about the politics and policy that shape life in rural Southwest Washington.</p>
+    <p class="actions"><a class="button" href="{{ site.substack }}/subscribe">Subscribe on Substack ↗</a></p>
+  </header>
+
+  <section class="verb-group">
+    <header>
+      <h2>Recent essays</h2>
+      <p>Politics, public policy, rural life, and the occasional new tool.</p>
+    </header>
+    <ul class="posts">
+      {% for post in writing.essays %}
+      <li>
+        <time class="meta" datetime="{{ post.date | isoDate }}">{{ post.date | niceDate }}</time>
+        <a href="{{ post.url }}"><span class="post-title">{{ post.title }}</span><span class="post-sub">{{ post.subtitle }}</span></a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="verb-group">
+    <header>
+      <h2>The Sunday Lookout</h2>
+      <p>A weekly show about the political news that matters in Lewis County, from D.C. to Olympia to our own backyard. <a href="/projects/the-sunday-lookout/">About the show →</a></p>
+    </header>
+    <ul class="posts compact">
+      {% for post in writing.episodes | limit(8) %}
+      <li>
+        <time class="meta" datetime="{{ post.date | isoDate }}">{{ post.date | niceDate }}</time>
+        <a href="{{ post.url }}"><span class="post-title">{{ post.title }}</span><span class="post-sub">{{ post.subtitle }}</span></a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <p class="back"><a class="arrow-link" href="{{ site.substack }}/archive">The full archive on Substack ↗</a></p>
+</div>

@@ -1,0 +1,21 @@
+{
+  "name": "Zac Eckstein",
+  "url": "https://zaceckstein.com",
+  "tagline": "A tendency to get involved.",
+  "description": "Zac Eckstein is a developer, marketer, writer, and community organizer living on five acres in rural Washington.",
+  "substack": "https://zaceckstein.substack.com",
+  "feed": "https://zaceckstein.substack.com/feed",
+  "nav": [
+    { "label": "About", "url": "/about/" },
+    { "label": "Projects", "url": "/projects/" },
+    { "label": "Writing", "url": "/writing/" },
+    { "label": "Now", "url": "/now/" },
+    { "label": "Contact", "url": "/contact/" }
+  ],
+  "verbs": [
+    { "key": "build", "label": "Build", "blurb": "Software, tools, and things made of wood." },
+    { "key": "write", "label": "Write", "blurb": "Essays, commentary, and policy proposals." },
+    { "key": "organize", "label": "Organize", "blurb": "Community projects, advocacy, and public service." },
+    { "key": "wonder", "label": "Wonder", "blurb": "Questions, experiments, and things I'm still figuring out." }
+  ]
+}
