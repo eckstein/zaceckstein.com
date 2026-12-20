@@ -1,0 +1,66 @@
+[
+  {
+    "title": "VoteMapWA",
+    "verb": "build",
+    "category": "Technology & Civics",
+    "status": "Active",
+    "featured": true,
+    "link": "https://votemapwa.org/",
+    "linkLabel": "votemapwa.org",
+    "summary": "Who we elect and how they vote in Olympia. An independent, free resource for exploring Washington's elections and state legislature, down to the precinct."
+  },
+  {
+    "title": "Woodworking",
+    "verb": "build",
+    "category": "Personal",
+    "status": "Perpetual",
+    "summary": "Before I worked at a keyboard, I worked in a shop. Ten years as a carpenter and technical director in live theater, and I still think more clearly with a tool in my hand."
+  },
+  {
+    "title": "The Sunday Lookout",
+    "verb": "write",
+    "category": "Media",
+    "status": "Weekly",
+    "featured": true,
+    "link": "https://zaceckstein.substack.com/",
+    "linkLabel": "The Lookout on Substack",
+    "home": "My weekly attempt to make sense of what's happening in Lewis County, Olympia, and Washington, D.C.",
+    "summary": "A weekly show about the political news that matters in Lewis County, from D.C. to Olympia to our own backyard. More than fifty episodes in."
+  },
+  {
+    "title": "Legislative Proposals",
+    "verb": "write",
+    "category": "Public Policy",
+    "status": "Ongoing",
+    "link": "https://zaceckstein.substack.com/p/private-equity-is-eating-libraries",
+    "linkLabel": "Latest: library e-book pricing",
+    "summary": "Original policy ideas and draft legislation, written down so they can be argued with. Currently: a Washington bill to rein in what libraries are charged for e-books."
+  },
+  {
+    "title": "Three to Five",
+    "verb": "organize",
+    "category": "Civic Engagement",
+    "status": "Active",
+    "featured": true,
+    "link": "https://lewiscounty3to5.com/",
+    "linkLabel": "lewiscounty3to5.com",
+    "home": "A grassroots effort to give Lewis County residents more representation in their county government.",
+    "summary": "A nonpartisan petition effort to expand the Lewis County commission from three members to five. The 2026 petition fell short, so we're aiming for the November 2027 ballot."
+  },
+  {
+    "title": "Lewis County Democrats",
+    "verb": "organize",
+    "category": "Chair",
+    "status": "Active",
+    "link": "https://lewiscountydemocrats.org/",
+    "linkLabel": "lewiscountydemocrats.org",
+    "summary": "I've chaired the county party since 2024 and was re-elected to a second term in 2026. In that time it has grown from a small group into a network of hundreds of neighbors focused on civic engagement and local advocacy."
+  },
+  {
+    "title": "2026 County Commissioner Campaign",
+    "verb": "organize",
+    "category": "Public Service",
+    "status": "Archived",
+    "summary": "I ran for Lewis County Commissioner in District 3 on fiscal accountability and showing up for East County. I finished third of five in the August primary."
+  }
+]

@@ -1,0 +1,43 @@
+---
+layout: base.njk
+title: Now
+permalink: /now/
+description: What Zac Eckstein is working on, thinking about, and learning right now.
+updated: 2026-12-19
+---
+<article class="page">
+  <header class="page-head">
+    <p class="meta">Now · Updated {{ updated | niceDate }}</p>
+    <h1>What I'm up to at the moment.</h1>
+    <p class="standfirst">A snapshot, updated whenever enough has changed. Inspired by the <a href="https://nownownow.com/about">/now page</a> movement.</p>
+  </header>
+
+  <dl class="now">
+    <div>
+      <dt>Working on</dt>
+      <dd>
+        <p>A bill in Washington state to rein in what libraries are charged for e-books. One company controls about 90% of that market, and libraries often pay several times the retail price for licenses that expire. I wrote up the problem and the fix in <a href="https://zaceckstein.substack.com/p/private-equity-is-eating-libraries">Private Equity is Eating Libraries</a>.</p>
+        <p>Getting <a href="https://votemapwa.org/">VoteMapWA</a> ready for the legislative session that starts in January. The election maps are done; the new part is following what the people we elected do once they get to Olympia.</p>
+        <p>Round two of <a href="https://lewiscounty3to5.com/">3 to 5</a>. The 2026 petition fell short, so we're starting earlier and aiming for the November 2027 ballot.</p>
+      </dd>
+    </div>
+    <div>
+      <dt>Recently</dt>
+      <dd>
+        <p>Helped pass the Timberland Regional Library levy lid lift, which voters across the five-county district approved in November.</p>
+      </dd>
+    </div>
+    <div>
+      <dt>Writing</dt>
+      <dd>
+        <p><a href="{{ site.substack }}">The Sunday Lookout</a> just passed fifty episodes and got a new format.{% if writing.essays.length %} Most recent essay: <a href="{{ writing.essays[0].url }}">{{ writing.essays[0].title }}</a>.{% endif %}</p>
+      </dd>
+    </div>
+    <div>
+      <dt>Thinking about</dt>
+      <dd>
+        <p>Who owns the things rural communities depend on, and how to put more of them back in local hands. Also what comes after a midterm.</p>
+      </dd>
+    </div>
+  </dl>
+</article>

@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Projects
+permalink: /projects/
+description: Software, writing, organizing, and other things Zac Eckstein has made, started, or gotten tangled up in.
+---
+<div class="page">
+  <header class="page-head">
+    <p class="meta">Projects</p>
+    <h1>I build. I write. I organize.</h1>
+    <p class="standfirst">A running collection of things I've made, started, or gotten tangled up in. Some are finished. Some are retired. Most are somewhere in between.</p>
+  </header>
+
+  {% for v in site.verbs %}
+  <section class="verb-group" id="{{ v.key }}">
+    <header>
+      <h2>{{ v.label }}</h2>
+      <p>{{ v.blurb }}</p>
+    </header>
+    <ol class="index">
+      {% for p in projects | byVerb(v.key) %}
+      <li>
+        <{% if p.link %}a href="{{ p.link }}"{% else %}div{% endif %} class="index-row">
+          <span class="index-main">
+            <span class="index-title">{{ p.title }}</span>
+            <span class="index-desc">{{ p.summary }}</span>
+            {% if p.link %}<span class="index-link">{{ p.linkLabel }} ↗</span>{% endif %}
+          </span>
+          <span class="index-meta meta">{{ p.category }}<br><span class="status status-{{ p.status | lower | replace(' ', '-') }}">{{ p.status }}</span></span>
+        </{% if p.link %}a{% else %}div{% endif %}>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endfor %}
+</div>
