@@ -7,34 +7,30 @@ description: Software, writing, organizing, and other things Zac Eckstein has ma
 <div class="page">
   <header class="page-head">
     <p class="meta">Projects</p>
-    <h1>I build. I write. I organize. I wonder.</h1>
+    <h1>I build. I write. I organize.</h1>
     <p class="standfirst">A running collection of things I've made, started, or gotten tangled up in. Some are finished. Some are retired. Most are somewhere in between.</p>
   </header>
 
   {% for v in site.verbs %}
-  {% set items = collections.projects | byVerb(v.key) %}
   <section class="verb-group" id="{{ v.key }}">
     <header>
       <h2>{{ v.label }}</h2>
       <p>{{ v.blurb }}</p>
     </header>
-    {% if items.length %}
     <ol class="index">
-      {% for p in items %}
+      {% for p in projects | byVerb(v.key) %}
       <li>
-        <a href="{{ p.url }}">
+        <{% if p.link %}a href="{{ p.link }}"{% else %}div{% endif %} class="index-row">
           <span class="index-main">
-            <span class="index-title">{{ p.data.title }}</span>
-            <span class="index-desc">{{ p.data.summary }}</span>
+            <span class="index-title">{{ p.title }}</span>
+            <span class="index-desc">{{ p.summary }}</span>
+            {% if p.link %}<span class="index-link">{{ p.linkLabel }} ↗</span>{% endif %}
           </span>
-          <span class="index-meta meta">{{ p.data.category }}<br><span class="status status-{{ p.data.status | lower | replace(' ', '-') }}">{{ p.data.status }}</span></span>
-        </a>
+          <span class="index-meta meta">{{ p.category }}<br><span class="status status-{{ p.status | lower | replace(' ', '-') }}">{{ p.status }}</span></span>
+        </{% if p.link %}a{% else %}div{% endif %}>
       </li>
       {% endfor %}
     </ol>
-    {% else %}
-    <p class="empty">Most of what belongs here hasn't been written down yet. In the meantime, the <a href="/now/">Now page</a> has what I'm currently chewing on.</p>
-    {% endif %}
   </section>
   {% endfor %}
 </div>

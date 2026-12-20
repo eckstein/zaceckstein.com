@@ -3,9 +3,9 @@ layout: base.njk
 ---
 <section class="hero">
   <div class="hero-copy">
-    <p class="meta">Ethel, Washington</p>
+    <p class="meta">Lewis County, Washington</p>
     <h1><span class="hello">Hi, I'm Zac.</span> I have a tendency to <em>get involved</em>.</h1>
-    <p class="lede">I'm a developer, marketer, writer, and community organizer living on five acres in rural Washington.</p>
+    <p class="lede">I'm a developer, marketer, writer, and community organizer in rural Washington.</p>
     <p>I spend my days working in education technology and much of my spare time building software, exploring public policy, and trying to improve the little corner of the world I call home.</p>
     <p class="aside">I also occasionally finish things.</p>
     <p class="actions">
@@ -42,15 +42,15 @@ layout: base.njk
     <h2>Things I've been working on</h2>
   </header>
   <ol class="index">
-    {% for p in collections.projects | featured %}
+    {% for p in projects | featured %}
     <li>
-      <a href="{{ p.url }}">
+      <a href="{{ p.link }}">
         <span class="index-num meta">0{{ loop.index }}</span>
         <span class="index-main">
-          <span class="index-title">{{ p.data.title }}</span>
-          <span class="index-desc">{{ p.data.home or p.data.summary }}</span>
+          <span class="index-title">{{ p.title }}</span>
+          <span class="index-desc">{{ p.home or p.summary }}</span>
         </span>
-        <span class="index-meta meta">{{ p.data.category }}</span>
+        <span class="index-meta meta">{{ p.category }}<br>{{ p.linkLabel }} ↗</span>
       </a>
     </li>
     {% endfor %}
@@ -73,19 +73,6 @@ layout: base.njk
     {% endfor %}
   </ul>
   <p><a class="arrow-link" href="/writing/">All writing →</a></p>
-</section>
-
-<section class="section split">
-  <figure class="split-photo">
-    <img src="/assets/img/workshop.webp" width="1600" height="900" alt="Zac cutting lumber on a miter saw in his workshop" loading="lazy">
-  </figure>
-  <div class="split-copy">
-    <p class="meta">Home</p>
-    <h2>Somewhere between Seattle and Portland.</h2>
-    <p>I live in Ethel, Washington, a small rural community in the foothills of the Cascades, with my dad and two large dogs.</p>
-    <p>When I'm away from a keyboard, there's a reasonable chance I'm in the workshop, working on the property, or starting another project I probably didn't need.</p>
-    <p><a class="arrow-link" href="/about/">More about my life →</a></p>
-  </div>
 </section>
 
 <section class="section invite">
