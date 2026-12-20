@@ -17,5 +17,8 @@ npm run build   # writes the site to _site/
 - `src/_data/writing.js`: pulls recent posts from the Substack feed each time the site builds, and falls back to `src/_lib/writing-cache.json` if the feed is unreachable
 - `src/_data/site.json`: navigation and site-wide text
 - `src/assets/`: styles and images
+- `src/sitemap.njk`, `src/robots.njk`: generate `sitemap.xml` and `robots.txt`
+
+Netlify builds every pull request as a deploy preview and publishes `main` to production.
 
 The Writing page only refreshes when the site rebuilds.
