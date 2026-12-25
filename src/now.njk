@@ -30,7 +30,7 @@ updated: 2026-12-19
     <div>
       <dt>Writing</dt>
       <dd>
-        <p><a href="{{ site.substack }}">The Sunday Lookout</a> just passed fifty episodes and got a new format.{% if writing.essays.length %} Most recent essay: <a href="{{ writing.essays[0].url }}">{{ writing.essays[0].title }}</a>.{% endif %}</p>
+        <p><a href="{{ site.substack }}">The Sunday Lookout</a> just passed fifty episodes and got a new format.{% if writing.essays.length %} Most recent essay: <a data-latest-essay href="{{ writing.essays[0].url }}">{{ writing.essays[0].title }}</a>.{% endif %}</p>
       </dd>
     </div>
     <div>
@@ -41,3 +41,4 @@ updated: 2026-12-19
     </div>
   </dl>
 </article>
+<script type="module" src="/assets/js/posts.js?v={{ build }}"></script>

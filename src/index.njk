@@ -64,7 +64,7 @@ layout: base.njk
     <h2>Lately, I've been thinking about…</h2>
     <p class="section-sub">Recent articles, observations, and half-finished answers to interesting questions.</p>
   </header>
-  <ul class="posts">
+  <ul class="posts" data-posts="essay" data-limit="4">
     {% for post in writing.essays | limit(4) %}
     <li>
       <time class="meta" datetime="{{ post.date | isoDate }}">{{ post.date | niceDate }}</time>
@@ -79,3 +79,4 @@ layout: base.njk
   <h2>Have an idea, a question, or a problem worth pulling apart?</h2>
   <p><a class="button" href="/contact/">Get in touch</a> <a class="arrow-link" href="/now/">See what I'm up to now →</a></p>
 </section>
+<script type="module" src="/assets/js/posts.js?v={{ build }}"></script>
