@@ -17,7 +17,7 @@ description: Essays and commentary on politics, policy, and rural life, plus The
       <h2>Recent essays</h2>
       <p>Politics, public policy, rural life, and the occasional new tool.</p>
     </header>
-    <ul class="posts">
+    <ul class="posts" data-posts="essay">
       {% for post in writing.essays %}
       <li>
         <time class="meta" datetime="{{ post.date | isoDate }}">{{ post.date | niceDate }}</time>
@@ -32,7 +32,7 @@ description: Essays and commentary on politics, policy, and rural life, plus The
       <h2>The Sunday Lookout</h2>
       <p>A weekly show about the political news that matters in Lewis County, from D.C. to Olympia to our own backyard.</p>
     </header>
-    <ul class="posts compact">
+    <ul class="posts compact" data-posts="episode" data-limit="8">
       {% for post in writing.episodes | limit(8) %}
       <li>
         <time class="meta" datetime="{{ post.date | isoDate }}">{{ post.date | niceDate }}</time>
@@ -44,3 +44,4 @@ description: Essays and commentary on politics, policy, and rural life, plus The
 
   <p class="back"><a class="arrow-link" href="{{ site.substack }}/archive">The full archive on Substack ↗</a></p>
 </div>
+<script type="module" src="/assets/js/posts.js?v={{ build }}"></script>
